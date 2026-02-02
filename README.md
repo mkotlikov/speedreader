@@ -2,10 +2,6 @@
 
 A high-performance, premium Single Page Application (SPA) designed for Rapid Serial Visual Presentation (RSVP) reading. SpeedReader X aligns words to their **Optimal Recognition Point (ORP)**, allowing you to absorb information up to 3x faster by eliminating eye movement.
 
-![Premium Design](https://img.shields.io/badge/Design-Premium-blue-style=for-the-badge)
-![Fast](https://img.shields.io/badge/Performance-Ultra--Fast-blue-style=for-the-badge)
-![Offline](https://img.shields.io/badge/Privacy-100%25_Local-green-style=for-the-badge)
-
 ## ✨ Features
 
 - **Optimal Recognition Point (ORP)**: Highlighting the "pivot" letter in red to minimize fixations.
